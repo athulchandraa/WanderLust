@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <!-- FONT AWESOME -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- GOOGLE FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Supermercado+One&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+<!-- NAVBAR -->
+ <nav class="NavBar">
+    <h3 id="BrandName"><i class="LogoIcon fa-brands fa-fly" style="color: rgb(236, 177, 18);"></i>WanderLust</h3>
+    <!-- CHECK BOX -->
+    <input type="checkbox" id="check">
+    <label for="check" class="MediaIcons">
+        <i id="Menu" class="MenuIcon fa-solid fa-bars" style="color: rgb(236, 177, 18);"></i>
+        <i id="Close" class="fa-solid fa-x" style="color: rgb(236, 177, 18);"></i>
+    </label>
+    <ul class="Links">
+        <li class="link"><a class="NavLink" href="#Homes">Home</a></li>
+        <li class="link"><a class="NavLink" href="#DestinationsScroll">Destinations</a></li>
+        <li class="link"><a class="NavLink" href="#package1">Packages</a></li>
+        <li class="link"><a class="NavLink" href="#ReviewScrolling">Reviews</a></li>
+        <li class="link"><a class="NavLink" href="#ContactScrolling">Contact</a></li>
+    </ul>
+ </nav>
+<!-- BANNER -->
+ <container class="Container" id="Homes">
+    <div class="BannerDescription">
+        <h2 id="BannerHead"><span id="HeadEdit1">EXPLORE</span></h2>
+        <h2 id="HeadEdit2">THE WORLD</h2>
+        <p id="BannerPara">Discover amazing places at the best prices</p>
+        <button id="btn">Book Now</button>
+    </div>
+    <div class="BannerImg">
+        <img id="Img" src="./MEDIA/BANNER IMG1.jpg" alt="No Image Found">
+    </div>
+ </container>
+<!-- POPULAR DESTINATIONS  -->
+
+    <input type="checkbox" id="check1">
+    <label for="check1" class="MobileDest">
+            <p id="MobileDestHead">POPULAR DESTINATIONS</p>
+            <i  class="MobileDestIcon fa-solid fa-arrow-right" id="MobileDestMenu"></i>
+            <i class="MobileDestIcon fa-solid fa-arrow-down" id="MobileDestClose"></i>     
+    </label>
+
+
+
+    <container class="Banner2">
+        <h4 class="Headings">POPULAR DESTINATIONS</h4>
+        <container class="Destination">
+        <div class="cards">
+            <img src="./MEDIA/TAJMAHAL.jpg" alt="" class="Dest">
+            <P class="DestDesc">TAJ MAHAL</P>
+        </div>
+        <div class="cards" id="DestinationsScroll">
+            <img src="./MEDIA/JAIPUR.jpg" alt="" class="Dest">
+            <P class="DestDesc">JAIPUR</P>
+        </div>
+        <div class="cards">
+            <img src="./MEDIA/MUNNAR.jpg" alt="" class="Dest">
+            <P class="DestDesc">MUNNAR</P>
+        </div>
+        <div class="cards">
+            <img src="./MEDIA/GOA BEACHES.jpg" alt="" class="Dest">
+            <P class="DestDesc">GOA BEACHES</P>
+        </div>
+    </container>
+
+
+
+    <input type="checkbox" id="check2">
+    <label for="check2" class="MobileDest">
+            <p id="MobileDestHead">TOUR PACKAGES</p>
+            <i  class="MobileDestIcon fa-solid fa-arrow-right" id="MobileDestMenu"></i>
+            <i class="MobileDestIcon fa-solid fa-arrow-down" id="MobileDestClose"></i>     
+    </label>
+
+
+
+    <!-- TOUR PACKAGE -->
+     <h4 class="Headings">TOUR PACKAGES</h4>
+    <container class="TourPackage">
+        <div id="package1" class="Package">
+            <img src="./MEDIA/MANALI.jpg" alt="" class="PackageImg">
+            <p class="PackageHead">MANALI PACKAGE</p>
+            <P class="PackageDesc">Manali is one of India's most popular hill stations and  famous trekking destinations, located in the Himalayan mountains. It is famous for its snow-capped peaks, pleasant climate, adventure activities,beautiful roads and beautiful valleys.</P>
+            <div class="PriceBooking">
+                <p class="PackagePrice">₹ 7000</p>
+                <button class="BookingBtn">Book Now</button>
+            </div>
+        </div>
+        <div class="Package">
+             <img src="./MEDIA/ANNAPURNA.jpg" alt="" class="PackageImg">
+             <p class="PackageHead">ANNAPURNA PACKAGE</p>
+            <P class="PackageDesc">Annapurna is one of the most famous trekking destinations in the world. Located in the Annapurna Massif, it offers stunning views of snow-covered mountains, forests, rivers, and traditional Himalayan villages.</P>
+            <div class="PriceBooking">
+                <p class="PackagePrice">₹ 7000</p>
+                <button class="BookingBtn">Book Now</button>
+            </div>
+        </div>
+        <div class="Package">
+             <img src="./MEDIA/NEPAL.jpg" alt="" class="PackageImg">
+             <p class="PackageHead">NEPAL PACKAGE</p>
+            <P class="PackageDesc">Nepal is a beautiful Himalayan country known for its majestic mountains, ancient temples, rich culture, and adventure tourism. It attracts travelers from around the world seeking both spiritual experiences and outdoor adventures.</P>
+            <div class="PriceBooking">
+                <p class="PackagePrice">₹ 7000</p>
+                <button class="BookingBtn">Book Now</button>
+            </div>
+            
+        </div>
+    </container>
+
+
+    <input type="checkbox" id="check3">
+    <label for="check3" class="MobileDest">
+            <p id="MobileDestHead">CUSTOMER REVIEW</p>
+            <i  class="MobileDestIcon fa-solid fa-arrow-right" id="MobileDestMenu"></i>
+            <i class="MobileDestIcon fa-solid fa-arrow-down" id="MobileDestClose"></i>     
+    </label>
+
+
+
+    <!-- CUSTOMER REVIEW -->
+    <h4 class="Headings">CUSTOMER REVIEWS</h4>
+    <container class="Review" id="ReviewScrolling">
+        <div id="review1" class="CustomerReview">
+            <p><i class=" UserIcon fa-solid fa-user" style="color: rgb(0, 0, 0);"></i> <span class="UserName">Alwin Benny</span></p>
+            <p class="stars"><i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i></p>
+            <p class="ReviewDesc">I used this platform to book a family trip, and it saved me a lot of time. The itinerary suggestions were helpful, and the prices were competitive. Customer support responded quickly when I had a question.</p>
+        </div>
+        <div class="CustomerReview">
+            <p><i class=" UserIcon fa-solid fa-user" style="color: rgb(0, 0, 0);"></i> <span class="UserName">Sangeeth</span></p>
+            <p class="stars"><i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star-half-stroke" style="color: rgb(255, 212, 59);"></i></p>
+            <p class="ReviewDesc">I used this platform to book a family trip, and it saved me a lot of time. The itinerary suggestions were helpful, and the prices were competitive. Customer support responded quickly when I had a question.</p>
+        </div>
+        <div class="CustomerReview">
+            <p><i class=" UserIcon fa-solid fa-user" style="color: rgb(0, 0, 0);"></i> <span class="UserName">Aswin Bose</span></p>
+            <p class="stars"><i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i></p>
+            <p class="ReviewDesc">I used this platform to book a family trip, and it saved me a lot of time. The itinerary suggestions were helpful, and the prices were competitive. Customer support responded quickly when I had a question.</p>
+        </div>
+    </container>
+
+
+        <input type="checkbox" id="check4">
+    <label for="check4" class="MobileDest">
+            <p id="MobileDestHead">CONTACT US</p>
+            <i  class="MobileDestIcon fa-solid fa-arrow-right" id="MobileDestMenu1"></i>
+            <i class="MobileDestIcon fa-solid fa-arrow-down" id="MobileDestClose1"></i>     
+    </label>
+
+
+    <!-- CONTACT US -->
+    <h4 class="Headings">CONTACT US</h4>
+    <container class="Contact" id="ContactScrolling">
+        <div class="ContactInfo">
+            <input id="ContactName" type="text" placeholder="Your Name" class="cont"><br>
+            <input id="ContactMail" type="email" placeholder="Your Email" class="cont"><br>
+            <textarea name="" id="ContactMsg" placeholder="Your Message" class="cont"></textarea><br>
+            <button id="ContactBtn">Send Message</button>
+        </div>
+        <div class="ContactImg">
+            <img id="ContactImg1" src="./MEDIA/CONTACTIMG.jpg" alt="No Image found">
+        </div>
+    </container>
+    <container class="footer">
+        <div class="AboutUs">
+            <h4 class="Headings1">ABOUT US</h4>
+            <p id="FootPara">Lorem ipsum dolor setur adipisicing Aperiam assumenda,<br> enim fugiat magnam quos necessitatibus iusto doloremque fugit ex!</p>
+            <p><i class="SocialIcons fa-brands fa-facebook-f" style="color: rgb(0, 0, 0);"></i></i>
+                <i class="SocialIcons fa-brands fa-instagram" style="color: rgb(0, 0, 0);"></i>
+                <i class="SocialIcons fa-brands fa-linkedin-in" style="color: rgb(0, 0, 0);"></i>
+                <i class="SocialIcons fa-brands fa-pinterest-p" style="color: rgb(0, 0, 0);"></i></p>
+        </div>
+        <div class="QuickLinks">
+            <h4 class="Headings1">ABOUT US</h4>
+            <ul class="footQuickLinks">
+                <li class="quickLinks">Home</li>
+                <li class="quickLinks">Destinations</li>
+                <li class="quickLinks">Packages</li>
+                <li class="quickLinks">Reviews</li>
+                <li class="quickLinks">Contact</li>
+            </ul>
+        </div>
+        <div class="TopDestinations">
+            <h4 class="Headings1">TOP DESTINATIONS</h4>
+            <ul class="footQuickLinks">
+                <li class="quickLinks">India</li>
+                <li class="quickLinks">Bali</li>
+                <li class="quickLinks">Maldives</li>
+                <li class="quickLinks">Dubai</li>
+                <li class="quickLinks">Switzerland</li>
+            </ul>
+        </div>
+        <div class="NewsLetters">
+            <h4 class="Headings1">NEWSLETTER</h4>
+            <input type="email" placeholder="Enter Your Email" id="FootMail"><br>
+            <button id="FootBtn">Subscribe</button>
+        </div>
+    </container>
+ </container>
+
+<!-- FOOTER -->
+</body>
+</html>

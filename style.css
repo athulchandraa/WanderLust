@@ -1,0 +1,604 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+.NavBar{
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid black; */
+    box-shadow: 0px 1px 0px 0px;
+    position: fixed;
+    width: 100%;
+    background-color: whitesmoke;
+}
+.MediaIcons{
+    font-size: 22px;
+    display: none;
+}
+#check{
+    display: none;
+}
+.LogoIcon{
+    font-size: 32px;
+}
+.Links{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+.link{
+    margin-left: 20px;
+}
+.NavLink{
+    text-decoration: none;
+    color: black;
+}
+.NavLink:hover{
+    color: orangered;
+}
+
+/* BANNER */
+.Banner2{
+    padding: 20px 8%;
+}
+#HeadEdit1{
+    font-size: 40px;
+    font-weight: 800;
+    color: white;
+}
+#HeadEdit2{
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(59, 59, 184);
+}
+
+.Container{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    padding: 40px 8%;
+    gap: 200px;
+    /* top: 100%; */
+    /* margin-left: 100px; */
+    background-color: rgb(0, 0, 0) ;
+    align-items: center;
+    box-shadow: 0px 1px 0px 0px;
+}
+#Img{
+    width: 90%;
+    height: 90%;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px 2px ;
+    margin-top: 60px;
+
+}
+.Dest{
+    border-radius: 5px;
+}
+#BannerHead{
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+#BannerPara{
+    /* font-weight: 600; */
+    margin-bottom: 10px;
+    color: whitesmoke;
+}
+#btn{
+    padding: 2%;
+    width: 30%;
+    border: none;
+    background-color: orangered;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+#btn:hover{
+    transform: scale(1.1);
+}
+
+/* CARDS */
+/* .Banner2{
+    
+} */
+.Headings{
+    text-align: center;
+    margin-top: 3%;
+    margin-bottom: 2%;
+}
+.Destination{
+    display: flex;
+    justify-content: space-evenly;
+    /* flex-wrap: wrap; */
+}
+.cards{
+    width: 250px;
+    height: 220px;
+    border: 2px solid;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    animation: fadeIn 1.5s ease;
+}
+.cards:hover{
+    transform: translateY(-20px);
+}
+.Dest{
+    width: 100%;
+}
+.DestDesc{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/*TOUR PACKAGE */
+
+.TourPackage{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.Package{
+    width: 400px;
+    height: 520px;
+    border: 2px solid;
+    padding: 10px;
+}
+.PackageImg{
+    width: 100%;
+}
+.PackageHead{
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.PackageDesc{
+    margin-bottom: 20px;
+}
+.PriceBooking{
+    display: flex;
+    justify-content: space-between;
+}
+.BookingBtn{
+    /* border: none; */
+    width: 25%;
+    height: 30px;
+    padding: 5px;
+    background-color: orangered;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+.BookingBtn:hover{
+    transform: scale(1.1);
+}
+.PackagePrice{
+    font-size: 18px;
+}
+
+/* REVIEWS */
+
+.Review{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    padding: 0% 4%;
+    /* flex-wrap: wrap; */
+}
+.CustomerReview{
+    width: 33.3%;
+    border: 2px solid;
+    height: 300px;
+    padding: 40px;
+    border-radius: 10px;
+    /* width: fit-content; */
+}
+.ReviewUser{
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+}
+.UserIcon{
+    font-size: 30px;
+}
+.stars{
+    padding: 15px;
+    margin-left: 30px;
+}
+
+/* CONTACT */
+
+.Contact{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 80px;
+    padding: 20px 8%;
+    box-shadow:0px 1px 0px 0px ;
+}
+#ContactImg1{
+    width: 100%;
+    height: 80%;
+}
+.ContactInfo{
+    width: 100%;
+}
+.cont{
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#ContactName{
+    width: 100%;
+    height: 7%;
+}
+#ContactMail{
+    width: 100%;
+    height: 7%;
+}
+#ContactMsg{
+    width: 100%;
+    height: 15%;
+}
+#ContactBtn{
+    background-color: orangered;
+    border-radius: 5px;
+    border: none;
+    color: whitesmoke;
+    font-weight: 700;
+    padding: 10px;
+    transition: 0.3s ease;
+}
+#ContactBtn:hover{
+    transform:scale(1.1) ;
+}
+
+/* FOOTER */
+
+.footer{
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: space-between;
+    padding: 30px;
+    align-items: baseline;
+}
+.footQuickLinks{
+    list-style: none;
+}
+.Headings1{
+    text-align: start;
+    margin-bottom: 20px;
+}
+#FootPara{
+    margin-bottom: 20px;
+}
+.SocialIcons{
+    margin-right: 15%;
+}
+#FootMail{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+#FootBtn{
+    width: 70%;
+    padding: 5px;
+    background-color: rgb(175, 2, 2);
+    font-weight: 700;
+    color: whitesmoke;
+    transition: 0.3s ease;
+}
+#FootBtn:hover{
+    transform: scale(1.1);
+}
+.MobileDest{
+    display: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+#check1{
+    display: none;
+}
+#check2{
+    display: none;
+}
+#check3{
+    display: none;
+}
+#check4{
+    display: none;
+}
+
+
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+    0%{opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+
+/* RESPONSIVE FOR TAB  */
+
+@media(min-width:768px) and (max-width:1199px){
+    .MediaIcons{
+        display: block;
+    }
+    .MediaIcons #Close{
+        display: none   ;
+    }
+    #check:checked~.MediaIcons #Menu{
+        display: none;
+    }
+    #check:checked~.MediaIcons #Close{
+        display: block;
+    }
+    .NavLink{
+        color: whitesmoke;
+    }
+    .Links{
+        position: absolute;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        top: 100%;
+        right: 0%;
+        border: 2px solid white;
+        /* height: 43%; */
+        display: none;
+        height: fit-content;
+    }
+    .link{
+        margin-top: 25px;
+    }
+    #check:checked~.Links{
+        display: block;
+    }
+
+    #btn{
+        width: 50%;
+    }
+    .cards{
+        /* height: 10%; */
+        height: fit-content;
+    }
+    #package1{display: none;}
+
+    .DestDesc{
+        margin-top: 0px;
+        font-size: 15px;
+    }
+
+
+
+    .CustomerReview{
+        height: fit-content;
+        flex-wrap: wrap;
+        width: fit-content;
+        padding: 20px;
+    }
+    #review1{
+        display: none;
+    }
+
+    .footer{
+        display: none;
+    }
+}
+
+
+
+/* MOBILE COMPACTABLE */
+
+@media (max-width:767px){
+     .MediaIcons{
+        display: block;
+    }
+    .MediaIcons #Close{
+        display: none   ;
+    }
+    #check:checked~.MediaIcons #Menu{
+        display: none;
+    }
+    #check:checked~.MediaIcons #Close{
+        display: block;
+    }
+    .NavLink{
+        color: whitesmoke;
+    }
+    .Links{
+        position: absolute;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        top: 100%;
+        right: 0%;
+        border: 2px solid white;
+        height: fit-content;
+        display: none;
+    }
+    .link{
+        margin-top: 25px;
+    }
+    #check:checked~.Links{
+        display: block;
+    }
+
+    #btn{
+        width: 50%;
+    }
+    .cards{
+        /* height: 10%; */
+        height: fit-content;
+    }
+    #package1{display: none;}
+
+    .DestDesc{
+        margin-top: 0px;
+    }
+    .Banner2{
+        margin-top: 0px;
+        padding-top: 0px;
+    }
+    .Destination{
+        margin-top: 0px;
+    }
+    .cards{
+        margin-top: 0px;
+    }
+
+    .CustomerReview{
+        height: fit-content;
+        flex-wrap: wrap;
+        width: fit-content;
+        padding: 20px;
+    }
+    #review1{
+        display: none;
+    }
+
+    .footer{
+        display: none;
+    }
+
+
+    .Container{
+       display: flex;
+       flex-direction: column-reverse;
+       gap: 20px;
+       align-items: center;
+       justify-content: center;
+    }
+    .BannerImg{
+        margin-left: 40px;
+    }
+    .BannerDescription{
+        text-align: center;
+    }
+    .MobileDest{
+        width: 100%;
+        height: 100px;
+        background-color: black;
+        color: whitesmoke;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        border: 2px solid whitesmoke;
+        /* margin-top: 20px; */
+    }
+    #MobileDestHead{
+        font-size: 22px;
+        font-weight: 800;
+    }
+    .MobileDestIcon{
+        color: orangered;
+        font-size: 40px;
+    }
+    .DestDesc{
+        font-size: 10px;
+    }
+    .Review{
+        flex-direction: column;
+    }
+    .Destination{
+        display: none;
+    }
+    .Headings{
+        display: none;
+    }
+    .TourPackage{
+        display: none;
+    }
+    .Review{
+        display: none;
+    }
+    .Contact{
+        display: none;
+    }
+    #MobileDestClose{
+        display: none;
+    }
+    #MobileDestClose1{
+        display: none;
+    }
+    #check1:checked~.MobileDest #MobileDestClose{
+        display: block;
+    }
+    #check1:checked~.MobileDest #MobileDestMenu{
+        display: none;
+    }
+    /* .Destination{
+        margin-left: 20%;
+    } */
+    .cards{
+        margin-bottom: 20px;
+        margin-top: 10px;
+    }
+    #check1:checked~.Banner2 .Destination{
+        display: inline-block;
+    }
+
+
+    #check2:checked~.MobileDest #MobileDestClose{
+        display: block;
+    }
+    #check2:checked~.MobileDest #MobileDestMenu{
+        display: none;
+    }
+    /* .TourPackage{
+        margin-left: 20%;
+    } */
+    .Package{
+        margin-bottom: 10px;
+    }
+    #check2:checked~.TourPackage{
+        display: inline-block;
+    }
+
+
+
+     #check3:checked~.MobileDest #MobileDestClose{
+        display: block;
+    }
+    #check3:checked~.MobileDest #MobileDestMenu{
+        display: none;
+    }
+    #check3:checked~.Review{
+        display: inline-block;
+    }
+
+
+    #check4:checked~.MobileDest #MobileDestClose1{
+        display: block;
+    }
+    #check4:checked~.MobileDest #MobileDestMenu1{
+        display: none;
+    }
+    #check4:checked~.Contact{
+        display: inline-block;
+    }
+    .ContactInfo{
+        margin-bottom: 10px;
+    }
+
+    
+}
